@@ -32,7 +32,7 @@ export default function App() {
             <ContactWidgets />
           </div>
 
-          <div className={StyleSheet.middle}>
+          <div className={styles.middle}>
             <Projects className={styles.card} />
             <About className={styles.card}/>
           </div>

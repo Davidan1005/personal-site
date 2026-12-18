@@ -1,24 +1,54 @@
 .container {
-    margin-top: 3rem;
-    height: 360px;
-    background-color: var(--warm-highlights);
-    
+  margin-top: 3rem;
+  min-height: 230px;
+  background-color: var(--warm-highlights);
+  padding: 28px 32px;
+  border-radius: 16px;
 
-    padding: 40px;
-    border-radius: 16px;
+  color: var(--bg);
+  font-size: 18px;
+  font-weight: 400;
 
-    color: var(--bg);
-    font-size: 18;
-    font-weight: 400;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
 
-    display: flex;
-    justify-content:left;
+.heading {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 600;
+  text-align: left;
+}
 
+.list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.card {
+  padding: 14px 16px;
+  border-radius: 12px;
+  background-color: rgba(0, 0, 0, 0.06);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.title {
+  margin: 0 0 6px;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.description {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  opacity: 0.9;
 }
 
 @media (min-width: 1200px) {
-  .container {
-    height: 150px; /* taller cards on widescreen */
+  .list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
-
